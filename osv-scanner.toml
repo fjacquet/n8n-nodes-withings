@@ -98,3 +98,23 @@ release, so no patched version exists). Dev-only: root -> @rollup/plugin-node-re
 used at build time on repo-owned rollup options. Not reachable: no untrusted object is ever merged.
 Re-check at expiry; drop when deepmerge ships a fix or the plugin stops depending on it.
 """
+
+[[IgnoredVulns]]
+id = "GHSA-c6wh-w8c3-cv3g"
+ignoreUntil = 2027-01-15
+reason = """
+Dev-only build tooling: @n8n/node-cli pins rimraf 6.0.1 exactly, which pulls glob 11.1.0 / minimatch 10.2.6
+(fixes need glob >=14.0.6 / minimatch >=11.0.8). Community-node packages may not use npm overrides (n8n-node lint
+rule no-overrides-field). Not shipped in the published node; patterns come from repo-owned build scripts, never
+untrusted input. Drop once @n8n/node-cli releases a rimraf >=6.1.4 pin.
+"""
+
+[[IgnoredVulns]]
+id = "GHSA-c859-jr93-m5j4"
+ignoreUntil = 2027-01-15
+reason = """
+Dev-only build tooling: @n8n/node-cli pins rimraf 6.0.1 exactly, which pulls glob 11.1.0 / minimatch 10.2.6
+(fixes need glob >=14.0.6 / minimatch >=11.0.8). Community-node packages may not use npm overrides (n8n-node lint
+rule no-overrides-field). Not shipped in the published node; patterns come from repo-owned build scripts, never
+untrusted input. Drop once @n8n/node-cli releases a rimraf >=6.1.4 pin.
+"""
