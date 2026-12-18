@@ -4,22 +4,6 @@
 # Exact versions + expiry: re-evaluated on every bump.
 
 [[PackageOverrides]]
-name = "qs"
-version = "6.15.2"
-ecosystem = "npm"
-vulnerability.ignore = true
-effectiveUntil = 2026-12-31
-reason = "Dev-only, pinned by @n8n/backend-network (via @n8n/node-cli); not shipped"
-
-[[PackageOverrides]]
-name = "stream-json"
-version = "1.9.1"
-ecosystem = "npm"
-vulnerability.ignore = true
-effectiveUntil = 2026-12-31
-reason = "Dev-only, pinned by @n8n/backend-common (via @n8n/node-cli); not shipped"
-
-[[PackageOverrides]]
 name = "uuid"
 version = "10.0.0"
 ecosystem = "npm"
@@ -36,22 +20,6 @@ effectiveUntil = 2026-12-31
 reason = "Dev-only, pinned exactly by n8n-workflow; not shipped"
 
 [[PackageOverrides]]
-name = "handlebars"
-version = "4.7.9"
-ecosystem = "npm"
-vulnerability.ignore = true
-effectiveUntil = 2026-12-31
-reason = "Dev-only, pinned by @n8n/node-cli; not shipped"
-
-[[PackageOverrides]]
-name = "basic-ftp"
-version = "5.3.1"
-ecosystem = "npm"
-vulnerability.ignore = true
-effectiveUntil = 2026-12-31
-reason = "Dev-only, pulled by release-it via proxy-agent/get-uri; not shipped"
-
-[[PackageOverrides]]
 name = "zod"
 version = "3.25.76"
 ecosystem = "npm"
@@ -60,12 +28,12 @@ effectiveUntil = 2026-12-31
 reason = "Dev-only, pinned exactly by the @n8n/* packages pulled in by @n8n/node-cli (n8n-workflow only declares it as a peer); not shipped"
 
 [[PackageOverrides]]
-name = "undici"
-version = "7.29.1"
+name = "css-what"
+version = "7.0.0"
 ecosystem = "npm"
 vulnerability.ignore = true
-effectiveUntil = 2026-12-31
-reason = "Dev-only, pinned exactly by release-it; not shipped"
+effectiveUntil = 2027-03-31
+reason = "Dev-only, css-select 6.0.0 requires ^7 (via @n8n/eslint-plugin-community-nodes, @n8n/node-cli); fix is 8.1.0; not shipped"
 
 [[IgnoredVulns]]
 id = "GHSA-3g3m-2fjr-6pw4"
