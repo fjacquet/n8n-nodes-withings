@@ -52,7 +52,7 @@
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.2",
-    "@n8n/node-cli": "^0.53.4",
+    "@n8n/node-cli": "^1.7.2",
     "eslint": "9.39.5",
     "n8n-workflow": "2.40.1",
     "release-it": "^21.1.1",
