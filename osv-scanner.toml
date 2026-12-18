@@ -8,7 +8,7 @@ name = "uuid"
 version = "10.0.0"
 ecosystem = "npm"
 vulnerability.ignore = true
-effectiveUntil = 2026-12-31
+effectiveUntil = 2027-03-31
 reason = "Dev-only, required ^10 by @langchain/classic and @langchain/community (via @n8n/node-cli); not shipped"
 
 [[PackageOverrides]]
@@ -16,7 +16,7 @@ name = "axios"
 version = "1.18.0"
 ecosystem = "npm"
 vulnerability.ignore = true
-effectiveUntil = 2026-12-31
+effectiveUntil = 2027-03-31
 reason = "Dev-only, pinned exactly by n8n-workflow; not shipped"
 
 [[PackageOverrides]]
@@ -24,8 +24,8 @@ name = "zod"
 version = "3.25.76"
 ecosystem = "npm"
 vulnerability.ignore = true
-effectiveUntil = 2026-12-31
-reason = "Dev-only, pinned exactly by the @n8n/* packages pulled in by @n8n/node-cli (n8n-workflow only declares it as a peer); not shipped"
+effectiveUntil = 2027-03-31
+reason = "Dev-only, pinned exactly by n8n-workflow 2.40.1 and its @n8n/expression-runtime; drop when the n8n-workflow pin moves; not shipped"
 
 [[PackageOverrides]]
 name = "css-what"
