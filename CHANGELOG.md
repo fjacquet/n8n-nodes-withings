@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+## 2.0.3 — 2026-12-18
+
+### Changed
+
+- No change to the published node. Lockfile refreshed for current security advisories; Dependabot enabled.
+
 ### Changed
 
 - README documents n8n 3.0: the node works unchanged (checked against the 3.0.1 release candidate), but n8n 3.0 disables unverified community packages by default, so `N8N_UNVERIFIED_PACKAGES_ENABLED=true` must be set on the n8n container.
