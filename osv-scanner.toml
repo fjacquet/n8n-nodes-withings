@@ -118,3 +118,12 @@ Dev-only build tooling: @n8n/node-cli pins rimraf 6.0.1 exactly, which pulls glo
 rule no-overrides-field). Not shipped in the published node; patterns come from repo-owned build scripts, never
 untrusted input. Drop once @n8n/node-cli releases a rimraf >=6.1.4 pin.
 """
+
+[[IgnoredVulns]]
+id = "GHSA-rfgr-cjwv-66j6"
+ignoreUntil = 2027-01-30
+reason = """
+semver 7.7.3 (fixed 7.8.6). Dev-only: @n8n/utils (via @n8n/eslint-plugin-community-nodes) pins
+semver 7.7.3 exactly, so npm update cannot move it. Not reachable: semver only parses repo-owned
+version strings at lint time. Re-check at expiry; drop once @n8n/utils accepts semver >=7.8.6.
+"""
