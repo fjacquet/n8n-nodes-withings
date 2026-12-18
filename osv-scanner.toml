@@ -12,20 +12,12 @@ effectiveUntil = 2027-03-31
 reason = "Dev-only, required ^10 by @langchain/classic and @langchain/community (via @n8n/node-cli); not shipped"
 
 [[PackageOverrides]]
-name = "axios"
-version = "1.18.0"
-ecosystem = "npm"
-vulnerability.ignore = true
-effectiveUntil = 2027-03-31
-reason = "Dev-only, pinned exactly by n8n-workflow; not shipped"
-
-[[PackageOverrides]]
 name = "zod"
 version = "3.25.76"
 ecosystem = "npm"
 vulnerability.ignore = true
 effectiveUntil = 2027-03-31
-reason = "Dev-only, pinned exactly by n8n-workflow 2.40.1 and its @n8n/expression-runtime; drop when the n8n-workflow pin moves; not shipped"
+reason = "Dev-only, pinned exactly by n8n-workflow and @n8n/expression-runtime, required ^3 by openai and stagehand (via @n8n/node-cli); not shipped"
 
 [[PackageOverrides]]
 name = "css-what"
