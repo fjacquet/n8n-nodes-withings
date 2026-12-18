@@ -6,6 +6,10 @@ updates:
       interval: weekly
       day: monday
     open-pull-requests-limit: 10
+    ignore:
+      # typescript-eslint (via @n8n/node-cli) only supports typescript <6.1.0
+      - dependency-name: typescript
+        versions: [">=6.1.0"]
     groups:
       npm-minor-patch:
         update-types:

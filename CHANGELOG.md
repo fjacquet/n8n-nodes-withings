@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+### Changed
+
+- No change to the published node. Dev tooling moves to eslint 10 and `n8n-workflow` 3.6 (current stable); a new CI job still typechecks and tests against `n8n-workflow` 2.40.1, the oldest supported n8n. TypeScript stays on 6.0 until typescript-eslint supports 6.1+.
+
 ## 2.0.3 — 2026-12-18
 
 ### Changed

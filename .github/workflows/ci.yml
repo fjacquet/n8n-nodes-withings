@@ -24,3 +24,18 @@ jobs:
       - run: npm run typecheck
       - run: npm test
       - run: npm run build
+
+  # Oldest supported n8n (README): typecheck and test against its n8n-workflow.
+  oldest-n8n:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      # --force, not --legacy-peer-deps: the latter prunes vite (vitest's peer)
+      - run: npm install --no-save --force n8n-workflow@2.40.1
+      - run: npm run typecheck
+      - run: npm test
