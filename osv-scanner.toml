@@ -12,14 +12,6 @@ effectiveUntil = 2027-03-31
 reason = "Dev-only, required ^10 by @langchain/classic and @langchain/community (via @n8n/node-cli); not shipped"
 
 [[PackageOverrides]]
-name = "zod"
-version = "3.25.76"
-ecosystem = "npm"
-vulnerability.ignore = true
-effectiveUntil = 2027-03-31
-reason = "Dev-only, pinned exactly by n8n-workflow and @n8n/expression-runtime, required ^3 by openai and stagehand (via @n8n/node-cli); not shipped"
-
-[[PackageOverrides]]
 name = "css-what"
 version = "7.0.0"
 ecosystem = "npm"
@@ -50,26 +42,6 @@ the toolchain parents accept minimatch >=11.0.1.
 """
 
 [[IgnoredVulns]]
-id = "GHSA-gcqx-w48m-w2h4"
-ignoreUntil = 2027-01-30
-reason = """
-deepmerge mergeObject() prototype poisoning (OSV last_affected 4.3.1, which is the newest
-release, so no patched version exists). Dev-only: root -> @rollup/plugin-node-resolve -> deepmerge ^4.2.2,
-used at build time on repo-owned rollup options. Not reachable: no untrusted object is ever merged.
-Re-check at expiry; drop when deepmerge ships a fix or the plugin stops depending on it.
-"""
-
-[[IgnoredVulns]]
-id = "GHSA-c6wh-w8c3-cv3g"
-ignoreUntil = 2027-01-15
-reason = """
-Dev-only build tooling: @n8n/node-cli pins rimraf 6.0.1 exactly, which pulls glob 11.1.0 / minimatch 10.2.6
-(fixes need glob >=14.0.6 / minimatch >=11.0.8). Community-node packages may not use npm overrides (n8n-node lint
-rule no-overrides-field). Not shipped in the published node; patterns come from repo-owned build scripts, never
-untrusted input. Drop once @n8n/node-cli releases a rimraf >=6.1.4 pin.
-"""
-
-[[IgnoredVulns]]
 id = "GHSA-c859-jr93-m5j4"
 ignoreUntil = 2027-01-15
 reason = """
@@ -87,3 +59,33 @@ semver 7.7.3 (fixed 7.8.6). Dev-only: @n8n/utils (via @n8n/eslint-plugin-communi
 semver 7.7.3 exactly, so npm update cannot move it. Not reachable: semver only parses repo-owned
 version strings at lint time. Re-check at expiry; drop once @n8n/utils accepts semver >=7.8.6.
 """
+
+[[IgnoredVulns]]
+id = "GHSA-42h4-gpjh-8xhf"
+ignoreUntil = 2027-01-31
+reason = "Dev-only domutils 3.2.2, pulled by @n8n/eslint-plugin-community-nodes -> css-select ^6; not shipped. Drop when n8n updates it."
+
+[[IgnoredVulns]]
+id = "GHSA-5pwf-qwq7-cwxj"
+ignoreUntil = 2027-01-31
+reason = "Dev-only domutils 3.2.2, pulled by @n8n/eslint-plugin-community-nodes -> css-select ^6; not shipped. Drop when n8n updates it."
+
+[[IgnoredVulns]]
+id = "GHSA-67qx-9g9r-35qr"
+ignoreUntil = 2027-01-31
+reason = "Dev-only domutils 3.2.2, pulled by @n8n/eslint-plugin-community-nodes -> css-select ^6; not shipped. Drop when n8n updates it."
+
+[[IgnoredVulns]]
+id = "GHSA-f3vc-4w2g-4762"
+ignoreUntil = 2027-01-31
+reason = "Dev-only domutils 3.2.2, pulled by @n8n/eslint-plugin-community-nodes -> css-select ^6; not shipped. Drop when n8n updates it."
+
+[[IgnoredVulns]]
+id = "GHSA-pvqx-4ghw-x6gp"
+ignoreUntil = 2027-01-31
+reason = "Dev-only domutils 3.2.2, pulled by @n8n/eslint-plugin-community-nodes -> css-select ^6; not shipped. Drop when n8n updates it."
+
+[[IgnoredVulns]]
+id = "GHSA-qx47-vpjg-465w"
+ignoreUntil = 2027-01-31
+reason = "Dev-only domutils 3.2.2, pulled by @n8n/eslint-plugin-community-nodes -> css-select ^6; not shipped. Drop when n8n updates it."
