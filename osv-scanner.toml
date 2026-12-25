@@ -59,3 +59,33 @@ semver 7.7.3 (fixed 7.8.6). Dev-only: @n8n/utils (via @n8n/eslint-plugin-communi
 semver 7.7.3 exactly, so npm update cannot move it. Not reachable: semver only parses repo-owned
 version strings at lint time. Re-check at expiry; drop once @n8n/utils accepts semver >=7.8.6.
 """
+
+[[IgnoredVulns]]
+id = "GHSA-42h4-gpjh-8xhf"
+ignoreUntil = 2027-01-31
+reason = "Dev-only domutils 3.2.2, pulled by @n8n/eslint-plugin-community-nodes -> css-select ^6; not shipped. Drop when n8n updates it."
+
+[[IgnoredVulns]]
+id = "GHSA-5pwf-qwq7-cwxj"
+ignoreUntil = 2027-01-31
+reason = "Dev-only domutils 3.2.2, pulled by @n8n/eslint-plugin-community-nodes -> css-select ^6; not shipped. Drop when n8n updates it."
+
+[[IgnoredVulns]]
+id = "GHSA-67qx-9g9r-35qr"
+ignoreUntil = 2027-01-31
+reason = "Dev-only domutils 3.2.2, pulled by @n8n/eslint-plugin-community-nodes -> css-select ^6; not shipped. Drop when n8n updates it."
+
+[[IgnoredVulns]]
+id = "GHSA-f3vc-4w2g-4762"
+ignoreUntil = 2027-01-31
+reason = "Dev-only domutils 3.2.2, pulled by @n8n/eslint-plugin-community-nodes -> css-select ^6; not shipped. Drop when n8n updates it."
+
+[[IgnoredVulns]]
+id = "GHSA-pvqx-4ghw-x6gp"
+ignoreUntil = 2027-01-31
+reason = "Dev-only domutils 3.2.2, pulled by @n8n/eslint-plugin-community-nodes -> css-select ^6; not shipped. Drop when n8n updates it."
+
+[[IgnoredVulns]]
+id = "GHSA-qx47-vpjg-465w"
+ignoreUntil = 2027-01-31
+reason = "Dev-only domutils 3.2.2, pulled by @n8n/eslint-plugin-community-nodes -> css-select ^6; not shipped. Drop when n8n updates it."
