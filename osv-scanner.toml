@@ -12,14 +12,6 @@ effectiveUntil = 2027-03-31
 reason = "Dev-only, required ^10 by @langchain/classic and @langchain/community (via @n8n/node-cli); not shipped"
 
 [[PackageOverrides]]
-name = "zod"
-version = "3.25.76"
-ecosystem = "npm"
-vulnerability.ignore = true
-effectiveUntil = 2027-03-31
-reason = "Dev-only, pinned exactly by n8n-workflow and @n8n/expression-runtime, required ^3 by openai and stagehand (via @n8n/node-cli); not shipped"
-
-[[PackageOverrides]]
 name = "css-what"
 version = "7.0.0"
 ecosystem = "npm"
@@ -47,26 +39,6 @@ backport exists for the 3.x/5.x/10.x lines still required by eslint, filelist, t
 Dev-only lint/build toolchain. Not reachable: patterns come from repo-owned config files, never
 from untrusted input, and the worst case is a hung local build. Re-check at expiry; drop once
 the toolchain parents accept minimatch >=11.0.1.
-"""
-
-[[IgnoredVulns]]
-id = "GHSA-gcqx-w48m-w2h4"
-ignoreUntil = 2027-01-30
-reason = """
-deepmerge mergeObject() prototype poisoning (OSV last_affected 4.3.1, which is the newest
-release, so no patched version exists). Dev-only: root -> @rollup/plugin-node-resolve -> deepmerge ^4.2.2,
-used at build time on repo-owned rollup options. Not reachable: no untrusted object is ever merged.
-Re-check at expiry; drop when deepmerge ships a fix or the plugin stops depending on it.
-"""
-
-[[IgnoredVulns]]
-id = "GHSA-c6wh-w8c3-cv3g"
-ignoreUntil = 2027-01-15
-reason = """
-Dev-only build tooling: @n8n/node-cli pins rimraf 6.0.1 exactly, which pulls glob 11.1.0 / minimatch 10.2.6
-(fixes need glob >=14.0.6 / minimatch >=11.0.8). Community-node packages may not use npm overrides (n8n-node lint
-rule no-overrides-field). Not shipped in the published node; patterns come from repo-owned build scripts, never
-untrusted input. Drop once @n8n/node-cli releases a rimraf >=6.1.4 pin.
 """
 
 [[IgnoredVulns]]
